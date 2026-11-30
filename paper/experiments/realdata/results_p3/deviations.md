@@ -152,3 +152,12 @@ The reviewer computed no arm, label, metric or rate. The purpose was a reader ch
 ## Storage format of the access log (2026-10-22)
 
 `access_log.tsv` (8,340,293 bytes) was over the 1 MB limit of `test_no_data_staged.sh`. It is now committed as `access_log.tsv.gz` (`gzip -n -9`, 176,231 bytes). `zcat access_log.tsv.gz | sha256sum` gives `6030048f0d91f5dadb699011c74e22d84c43d045ff9f9602f8f649d94f99a690`, the same as the old file. No row changed. `p3_traced.sh` now appends one gzip member per step. File names in the text above were renamed to `.gz`.
+
+## Local home path replaced (2026-11-30)
+
+The result files recorded the home directory of the machine that ran them. In 422 files under `paper/experiments/realdata/` that directory is now `/home/user` (the same number of characters, so every recorded file size still holds); one of them, `explore_boreas_pose.py`, now uses `~` instead. No measured value, row, rule, arm or threshold changed. Reason: the path names a private account and is not needed to read the results.
+
+* `path_redaction.tsv` lists the old and the new sha256 of every file that changed.
+* The 141 entries of `outputs_eval_kth_p0.sha256` (75), `outputs_eval_kth_p1.sha256` (60) and `outputs_smoke.sha256` (6) that covered changed files hold the new sha256.
+* `zcat access_log.tsv.gz | sha256sum` gives `d8490870e9aa53c4ac91dfa03653ebddb95b838608d2d9634544df2863b17d28`; before this change it gave `6030048f0d91f5dadb699011c74e22d84c43d045ff9f9602f8f649d94f99a690`. The pre-registration `PREREG_P3.md` is not edited and quotes the old value.
+* The files as first recorded are at the tag `paper-v2.1`.

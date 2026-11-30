@@ -1,4 +1,4 @@
-	Command being timed: "nice -n 19 /home/cona/.cache/strata_p3_build/build/realdata/p3_probe static-export --caches /mnt/d/wsl/strata/p3/feas_a4/cache10_r15.bin --arm sprt --res 0.4 --window 10 --periodicity 1 --mode independent --out-prefix /mnt/d/wsl/strata/p3/feas_a4/f --meta /mnt/d/wsl/strata/p3/feas_a4/f.meta"
+	Command being timed: "nice -n 19 /home/user/.cache/strata_p3_build/build/realdata/p3_probe static-export --caches /mnt/d/wsl/strata/p3/feas_a4/cache10_r15.bin --arm sprt --res 0.4 --window 10 --periodicity 1 --mode independent --out-prefix /mnt/d/wsl/strata/p3/feas_a4/f --meta /mnt/d/wsl/strata/p3/feas_a4/f.meta"
 	User time (seconds): 0.59
 	System time (seconds): 0.02
 	Percent of CPU this job got: 90%

@@ -1,11 +1,11 @@
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
@@ -16,10 +16,10 @@
 1882251 openat(AT_FDCWD, "/opt/ros/noetic/lib/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882251 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = 3
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/opt/ros/noetic/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC) = 3
-1882251 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882251 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/opt/ros/noetic/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882251 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
 1882251 openat(AT_FDCWD, "/dev/tty", O_RDWR|O_NONBLOCK) = -1 ENXIO (No such device or address)
@@ -39,37 +39,37 @@
 1882251 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
 1882251 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
 1882251 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
-1882251 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/run_all.sh", O_RDONLY) = 3
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882251 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/run_all.sh", O_RDONLY) = 3
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1882253 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882253 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882253 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
@@ -98,19 +98,19 @@
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpthread.so.0", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libutil.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
@@ -118,7 +118,7 @@
 1882253 <... openat resumed>)           = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 <... openat resumed>)           = 3
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
@@ -126,14 +126,14 @@
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
 1882252 <... openat resumed>)           = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libz.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882253 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC <unfinished ...>
 1882252 <... openat resumed>)           = -1 ENOENT (No such file or directory)
@@ -192,8 +192,8 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1882252 openat(AT_FDCWD, "/usr/local/lib/python3.8/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
+1882252 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
+1882252 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/__init__.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/json", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/decoder.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
@@ -220,7 +220,7 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/overrides.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/textwrap.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_umath.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libblas.so.3", O_RDONLY|O_CLOEXEC) = 3
@@ -266,7 +266,7 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_tests.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/_dtype_ctypes.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ctypes.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libffi.so.7", O_RDONLY|O_CLOEXEC) = 3
@@ -292,17 +292,17 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/__pycache__/linalg.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/twodim_base.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/lapack_lite.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblapack.so.3", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/_umath_linalg.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
@@ -326,13 +326,13 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/_compression.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/threading.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_bz2.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/lzma.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_lzma.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblzma.so.5", O_RDONLY|O_CLOEXEC) = 3
@@ -340,7 +340,7 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/financial.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/decimal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_decimal.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = 3
@@ -374,7 +374,7 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/base64.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/hmac.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_hashlib.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -416,7 +416,7 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/signal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/ssl.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1882252 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/opt/ros/noetic/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1882252 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -469,41 +469,41 @@
 1882252 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/tempfile.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/decorators.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1882252 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/nosetester.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
-1882252 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/sprt_static_only.pcd", O_RDONLY|O_CLOEXEC) = 3
+1882252 openat(AT_FDCWD, "/home/user/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
+1882252 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/sprt_static_only.pcd", O_RDONLY|O_CLOEXEC) = 3
 1882252 +++ exited with 0 +++
 1882253 +++ exited with 0 +++
 1882251 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1882252, si_uid=1000, si_status=0, si_utime=55555, si_stime=5004} ---
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1885964 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885964 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
@@ -542,12 +542,12 @@
 1885964 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpthread.so.0", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
@@ -555,12 +555,12 @@
 1885964 <... openat resumed>)           = 3
 1885964 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libutil.so.1", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885964 <... openat resumed>)           = 3
@@ -568,7 +568,7 @@
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885964 <... openat resumed>)           = 3
@@ -576,7 +576,7 @@
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885964 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
 1885963 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1885964 <... openat resumed>)           = 3
@@ -637,8 +637,8 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1885963 openat(AT_FDCWD, "/usr/local/lib/python3.8/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
+1885963 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
+1885963 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/__init__.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/json", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/decoder.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
@@ -665,7 +665,7 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/overrides.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/textwrap.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_umath.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libblas.so.3", O_RDONLY|O_CLOEXEC) = 3
@@ -711,7 +711,7 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_tests.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/_dtype_ctypes.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ctypes.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libffi.so.7", O_RDONLY|O_CLOEXEC) = 3
@@ -737,17 +737,17 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/__pycache__/linalg.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/twodim_base.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/lapack_lite.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblapack.so.3", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/_umath_linalg.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
@@ -771,13 +771,13 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/_compression.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/threading.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_bz2.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/lzma.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_lzma.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblzma.so.5", O_RDONLY|O_CLOEXEC) = 3
@@ -785,7 +785,7 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/financial.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/decimal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_decimal.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = 3
@@ -819,7 +819,7 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/base64.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/hmac.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_hashlib.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -861,7 +861,7 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/signal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/ssl.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1885963 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/opt/ros/noetic/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1885963 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -914,34 +914,34 @@
 1885963 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/tempfile.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/decorators.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1885963 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/nosetester.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
-1885963 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/sprt_not_rejected.pcd", O_RDONLY|O_CLOEXEC) = 3
+1885963 openat(AT_FDCWD, "/home/user/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
+1885963 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/sprt_not_rejected.pcd", O_RDONLY|O_CLOEXEC) = 3
 1885963 +++ exited with 0 +++
 1885964 +++ exited with 0 +++
 1882251 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1885963, si_uid=1000, si_status=0, si_utime=7674, si_stime=856} ---
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886527 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1886526 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886527 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1886526 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886527 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1886526 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1886527 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886527 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886527 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
@@ -961,17 +961,17 @@
 1886527 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpthread.so.0", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886526 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1886527 <... openat resumed>)           = 3
@@ -979,7 +979,7 @@
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libutil.so.1", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886526 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1886527 <... openat resumed>)           = 3
@@ -988,13 +988,13 @@
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1886527 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
@@ -1054,8 +1054,8 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1886526 openat(AT_FDCWD, "/usr/local/lib/python3.8/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
+1886526 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
+1886526 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/__init__.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/json", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/decoder.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
@@ -1082,7 +1082,7 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/overrides.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/textwrap.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_umath.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libblas.so.3", O_RDONLY|O_CLOEXEC) = 3
@@ -1128,7 +1128,7 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_tests.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/_dtype_ctypes.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ctypes.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libffi.so.7", O_RDONLY|O_CLOEXEC) = 3
@@ -1154,17 +1154,17 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/__pycache__/linalg.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/twodim_base.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/lapack_lite.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblapack.so.3", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/_umath_linalg.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
@@ -1188,13 +1188,13 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/_compression.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/threading.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_bz2.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/lzma.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_lzma.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblzma.so.5", O_RDONLY|O_CLOEXEC) = 3
@@ -1202,7 +1202,7 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/financial.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/decimal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_decimal.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = 3
@@ -1236,7 +1236,7 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/base64.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/hmac.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_hashlib.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -1278,7 +1278,7 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/signal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/ssl.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1886526 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/opt/ros/noetic/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1886526 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -1331,41 +1331,41 @@
 1886526 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/tempfile.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/decorators.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1886526 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/nosetester.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
-1886526 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/shipped_v0_1_static_only.pcd", O_RDONLY|O_CLOEXEC) = 3
+1886526 openat(AT_FDCWD, "/home/user/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
+1886526 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/shipped_v0_1_static_only.pcd", O_RDONLY|O_CLOEXEC) = 3
 1886526 +++ exited with 0 +++
 1886527 +++ exited with 0 +++
 1882251 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1886526, si_uid=1000, si_status=0, si_utime=24367, si_stime=2260} ---
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888199 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888199 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888199 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
@@ -1392,26 +1392,26 @@
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpthread.so.0", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libutil.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888198 <... openat resumed>)           = 3
 1888199 <... openat resumed>)           = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888198 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888199 <... openat resumed>)           = 3
@@ -1419,7 +1419,7 @@
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = 3
@@ -1427,7 +1427,7 @@
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888199 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libz.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888199 <... openat resumed>)           = 3
@@ -1487,8 +1487,8 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1888198 openat(AT_FDCWD, "/usr/local/lib/python3.8/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
+1888198 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
+1888198 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/__init__.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/json", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/decoder.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
@@ -1515,7 +1515,7 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/overrides.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/textwrap.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_umath.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libblas.so.3", O_RDONLY|O_CLOEXEC) = 3
@@ -1561,7 +1561,7 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_tests.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/_dtype_ctypes.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ctypes.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libffi.so.7", O_RDONLY|O_CLOEXEC) = 3
@@ -1587,17 +1587,17 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/__pycache__/linalg.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/twodim_base.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/lapack_lite.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblapack.so.3", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/_umath_linalg.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
@@ -1621,13 +1621,13 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/_compression.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/threading.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_bz2.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/lzma.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_lzma.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblzma.so.5", O_RDONLY|O_CLOEXEC) = 3
@@ -1635,7 +1635,7 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/financial.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/decimal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_decimal.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = 3
@@ -1669,7 +1669,7 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/base64.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/hmac.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_hashlib.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -1711,7 +1711,7 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/signal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/ssl.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888198 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/opt/ros/noetic/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888198 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -1764,41 +1764,41 @@
 1888198 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/tempfile.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/decorators.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888198 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/nosetester.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
-1888198 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/shipped_v0_1_not_rejected.pcd", O_RDONLY|O_CLOEXEC) = 3
+1888198 openat(AT_FDCWD, "/home/user/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
+1888198 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/kth5/shipped_v0_1_not_rejected.pcd", O_RDONLY|O_CLOEXEC) = 3
 1888198 +++ exited with 0 +++
 1888199 +++ exited with 0 +++
 1882251 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1888198, si_uid=1000, si_status=0, si_utime=7897, si_stime=906} ---
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/tls/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
-1888749 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1888749 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/tls/x86_64/x86_64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = -1 ENOENT (No such file or directory)
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
@@ -1821,17 +1821,17 @@
 1888749 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libpthread.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpthread.so.0", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libdl.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libutil.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libutil.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = 3
@@ -1839,7 +1839,7 @@
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libutil.so.1", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
@@ -1847,7 +1847,7 @@
 1888749 <... openat resumed>)           = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libexpat.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888748 <... openat resumed>)           = -1 ENOENT (No such file or directory)
@@ -1855,7 +1855,7 @@
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888749 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libz.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
 1888749 <... openat resumed>)           = 3
@@ -1916,8 +1916,8 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1888748 openat(AT_FDCWD, "/usr/local/lib/python3.8/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
+1888748 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY|O_CLOEXEC) = 3
+1888748 openat(AT_FDCWD, "/home/user/.claude/jobs/c7546c85/tmp/strata_v2_review/p3r4mine/kth_official_emul2.py", O_RDONLY) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/__init__.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/json", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/json/__pycache__/decoder.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
@@ -1944,7 +1944,7 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/overrides.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/textwrap.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_umath.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libblas.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libblas.so.3", O_RDONLY|O_CLOEXEC) = 3
@@ -1990,7 +1990,7 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/_multiarray_tests.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/core/__pycache__/_dtype_ctypes.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ctypes.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libffi.so.7", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libffi.so.7", O_RDONLY|O_CLOEXEC) = 3
@@ -2016,17 +2016,17 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/__pycache__/linalg.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/twodim_base.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/lapack_lite.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblapack.so.3", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblapack.so.3", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgfortran.so.5", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libquadmath.so.0", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/linalg/_umath_linalg.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
@@ -2050,13 +2050,13 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/_compression.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/threading.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_bz2.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/lzma.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_lzma.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/liblzma.so.5", O_RDONLY|O_CLOEXEC) = 3
@@ -2064,7 +2064,7 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/lib/__pycache__/financial.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/decimal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_decimal.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libmpdec.so.2", O_RDONLY|O_CLOEXEC) = 3
@@ -2098,7 +2098,7 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/base64.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/hmac.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_hashlib.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libcrypto.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -2140,7 +2140,7 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/signal.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/ssl.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1888748 openat(AT_FDCWD, "/home/user/catkin_ws/devel/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/opt/ros/noetic/lib/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
 1888748 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libssl.so.1.1", O_RDONLY|O_CLOEXEC) = 3
@@ -2193,7 +2193,7 @@
 1888748 openat(AT_FDCWD, "/usr/lib/python3.8/__pycache__/tempfile.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/decorators.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
 1888748 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/numpy/testing/_private/__pycache__/nosetester.cpython-38.pyc", O_RDONLY|O_CLOEXEC) = 3
-1888748 openat(AT_FDCWD, "/home/cona/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
+1888748 openat(AT_FDCWD, "/home/user/datasets/strata/kth/05/gt_cloud.pcd", O_RDONLY|O_CLOEXEC) = 3
 1888748 +++ exited with 0 +++
 1888749 +++ exited with 0 +++
 1882251 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1888748, si_uid=1000, si_status=0, si_utime=8270, si_stime=908} ---
