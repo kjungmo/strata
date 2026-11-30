@@ -36,7 +36,7 @@ fade. Sensor poses are full 6-DoF.
 > corrupts the map; there is no correction here.
 
 ## 📢 News
-- **2026-11-20** — Version 2 of the preprint was posted on Preprints.org (not peer reviewed): [doi:10.20944/preprints202610.2339.v2](https://doi.org/10.20944/preprints202610.2339.v2). Version 1 remains available at [doi:10.20944/preprints202610.2339.v1](https://doi.org/10.20944/preprints202610.2339.v1).
+- **2026-11-19** — Version 2 of the preprint was posted on Preprints.org (not peer reviewed): [doi:10.20944/preprints202610.2339.v2](https://doi.org/10.20944/preprints202610.2339.v2). Version 1 remains available at [doi:10.20944/preprints202610.2339.v1](https://doi.org/10.20944/preprints202610.2339.v1).
 - **2026-10** — Preprint posted on Preprints.org (version 1, not peer
   reviewed): [doi:10.20944/preprints202610.2339.v1](https://doi.org/10.20944/preprints202610.2339.v1).
 - **2026-10** — **Version 0.2.0, behaviour change** (branch `v2/evidence-sprt`, not yet
