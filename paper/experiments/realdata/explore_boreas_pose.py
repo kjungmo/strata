@@ -1,6 +1,6 @@
 import os, sys, csv, math
 import numpy as np
-D = '/home/cona/datasets/strata/boreas'
+D = os.path.expanduser('~/datasets/strata/boreas')
 for sid in ['boreas-2020-11-26-13-58', 'boreas-2021-04-08-12-44', 'boreas-2021-06-17-17-52']:
     fr = sorted(f for f in os.listdir(f'{D}/{sid}/lidar') if f.endswith('.bin'))
     t0 = int(fr[0][:-4]) * 1e-6 - 0.5; t1 = int(fr[-1][:-4]) * 1e-6 + 0.5

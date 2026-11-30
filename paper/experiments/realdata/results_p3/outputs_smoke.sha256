@@ -1,10 +1,10 @@
 # sha256  path (outputs of smoke up to 1 GB; LARGE lines: size and path of larger files)
-722364de4eab687a46c10dc8a189ba398790ad9bdcdb8cef42d882ca745aa1fb  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_octomap_all.json
-eac3ecc5234f9859046f6851101aed5efad2eb5de1c0a0675bab21d5e308bd38  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_octomap_not_rejected.json
-c9ea47f5f0dc301555d5920411daaf4119dfa31a90b6e01b4f3e793bc6d546df  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_octomap_static_only.json
-0be94432ac961803919002d31a15f5b4c5aa31b76030bba4eca63e74e3590924  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_shipped_v0_1_all.json
-cf6ea1158129dbf76a90a8088e68d1ad9871d6dcacd0244ce8dd7e13efcbd888  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_shipped_v0_1_not_rejected.json
-195a135a85f35d10428df05904f56f5c6ef9f95f81f44f23f0101d4c6fe066c7  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_shipped_v0_1_static_only.json
+5ca960c4de917c3f5d151f2ad6a7473db08a406e453b3f80f3b698b6c8c38c0e  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_octomap_all.json
+cd75b2801784807e0bb347557b1e6fec158924c369161056faac4c4045676545  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_octomap_not_rejected.json
+b7c8f43a1176e92b652fbeb574de14008dbcdbaa0d422218a06b22d20dde68de  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_octomap_static_only.json
+4ecfea01add1ba61d6882cddd44bb13d9f5ebd84eb62017f6debdb7aebd7d3a9  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_shipped_v0_1_all.json
+35f9072b9d65e2f107ce27922df9b02a32fe0cb8e107474e7858ea081333b3bd  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_shipped_v0_1_not_rejected.json
+707a11f6714154bc131e48fd66cc31a88f3d73dd4c303886d32ea58328f2353f  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_kth00_shipped_v0_1_static_only.json
 564eee6318e17841d78dd714bf1a8af8d164c1d50013e49cdeb57e0e33885b29  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_lil_dynamics_0_elite_like.json
 e4649db47f00c480cafd342570ff474402c3ab817f3aacfd4a1993cc859caf6f  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_lil_dynamics_0_octomap.json
 f98e9150bb0954b093bcc6baa397d0ec9793e33540df79baba90a991a47c3607  ~/kangj/strata/.claude/worktrees/v2-sprt/paper/experiments/realdata/results_p3/smoke_lil_dynamics_0_shipped_v0_1.json
